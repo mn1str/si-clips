@@ -1,0 +1,168 @@
+questions:
+  gender:
+    title: What is gender of the person receiving your gift?
+    answers:
+      male: Male
+      female: Female
+  male-relation:
+    title: This is gonna be hard. Guys don't buy gifts for other guys. Why are you buying him a gift?
+    answers:
+      dad: Dad
+      brother: Brother
+      uncle: Crazy Uncle Charlie
+      co-worker: Co-worker
+      father-in-law: Father-in-law
+  last-gift:
+    title: What did you get him last holiday season?
+    answers:
+      tie: A tie
+      tools: Power tools
+      mug: 'A mug that says World''s #1 Dad'
+      grill: A new grill
+  how-many-ties:
+    title: How original... how many ties does he own now?
+    answers:
+      over-75: '>75'
+      between-30-75: '<75 but >30'
+  dads-handy:
+    title: So dad is pretty handy huh?
+    answers:
+      'yes': Yes
+      'no': No, he just thinks he is. In reality, he just ends up making things worse when he tries to fix them.
+  uses-mug:
+    title: And does he actually use this mug?
+    answers:
+      'yes': Yes, that's the problem. He takes it everywhere and it's super embarrassing.
+      'no': No, I don't know why I even bother getting him gifts if he's not going to use them anyway
+  grill-excited:
+    title: Was he so excited to test out the new grill right away that almost started the house on fire?
+    answers:
+      'yes': Yes, that is exactly what happened.
+      'no': No... he actually did start the house on fire.
+  younger-or-older:
+    title: ''
+    answers:
+      younger: Younger
+      older: Older
+  picked-on-him:
+    title: So you probably picked on him when you were growing up?
+    answers:
+      'yes': Yeah, sure did
+      'no': No, never!
+  picked-on-you:
+    title: So he probably picked on you when you were growing up?
+    answers:
+      'yes': He was a master of the noogie.
+      'no': No, never!
+  last-time-saw-uncle:
+    title: Ah, yes, Crazy Uncle Charlie... When was the last time you saw him?
+    answers:
+      last-xmas: Last Christmas - He drank too much eggnog and passed out on the couch while watching basketball.
+      couple-weeks: A couple weeks ago at Thanksgiving - He ate too much turkey and passed out on the couch while watching football.
+      last-week: Last week when he invited himself over than passed out on the couch while watching 'Scandal'
+  is-your-boss:
+    title: Is this person your boss?
+    answers:
+      'yes': Yes
+      'no': No
+  do-you-like-him:
+    title: Do you like him?
+    answers:
+      'yes': Yes
+      'no': No
+  why-buying-her-gift:
+    title: Let's face it, you are in trouble. Why are you buying her a gift?
+    answers:
+      wife: Wife
+      girlfriend: Girlfriend
+      mom: Mom
+      mother-in-law: Mother-in-law
+      sister: Sister
+      co-worker: Co-worker
+  brewers-fan:
+    title: Is she a Brewers fan?
+    answers:
+      'yes': Yes
+      'no': Not yet
+  considered-clothes:
+    title: That's unfortunate, but she'll come around. Have you considered buying her clothes?
+    answers:
+      'yes': Yes
+      'no': No
+  do-you-know-her-size:
+    title: Really? You should know by now that no woman actually wants a man picking out her clothes. Do you even know her size?
+    answers:
+      'yes': Sure. I'm a size 36 so she's probably like a 32.
+      'no': Not a chance
+  mom-brewers-fan:
+    title: Is she a Brewers fan?
+    answers:
+      'yes': Yes
+      'no': She's not really in to sports.
+  what-else-she-like:
+    title: What else does she like?
+    answers:
+      fun-day-night-out: A fun day/night out
+      quality-time: Quality time with family/friends
+      delicious-food-drink: Delicious food and drink
+      collecting-ornaments: Collecting holiday ornaments
+  what-she-want:
+    title: What does she really want for the holidays?
+    answers:
+      fruit-cake: Fruit cake
+      plaque: A 'Home is where the Heart is' Plaque
+      sweater-for-dog: Hand-knit sweater for her lap dog
+      poster: One of those creepy posters where the kids are dressed up like adults
+  spoiled-as-a-child:
+    title: Was she spoiled as a child?
+    answers:
+      'yes': Got everything she ever wanted. One Christmas, she got a pony. The best thing I got that year was a pack of new socks.
+      'no': No, she was adorable!
+  still-dwelling:
+    title: You're still dwelling on this?
+    answers:
+      start-fresh: Time to start fresh. 'Tis the season for giving and forgiving!
+  do-you-know-anything:
+    title: Do you know anything about this person?
+    answers:
+      'yes': I think she has a cat.
+      'no': Nope. Drew her name out of a hat for Secret Santa.
+ 
+results:
+  tie-over-75: 'I think you can skip a year of the ties. How about this year you get him a gift that won''t end up thrown in the back of the closet? Like a Holiday 4-Pack.'
+  tie-between-30-75: 'I know you are worried that Dad needs another tie, but if he can go an entire month without wearing the same tie twice I think he is ok on ties. Let''s go with a Holiday 4-Pack this year.'
+  dads-handy-yes: 'Then he already has all the tools he needs. Get him a Holiday 4-Pack instead.'
+  dads-handy-no: 'Stop enabling this behavior and get him a Holiday 4-Pack this year.'
+  uses-mug-yes: 'Here''s what you do: "accidentally" drop the mug and get him a Holiday 4-Pack to make up for your clumsiness.'
+  uses-mug-no: 'Then get him a gift he will actually use... like a Holiday 4-Pack.'
+  grill-fire-hazard: 'For the rest of the family''s safety you need to get him a gift that is not a fire hazard... like a Holiday 4-Pack.'
+  picked-on-him-yes: 'Show him how much you''ve grown and make amends for your adolescent bullying by getting him a Holiday 4-Pack.'
+  picked-on-him-no: 'You are the best older brother ever! You have probably already bought him multiple Holiday 4-Packs.'
+  picked-on-you-yes: 'Here''s what you do: Get him a Holiday 4-Pack, then get yourself a 10-Pack and passive-aggressively demonstrate your newfound superiority.'
+  picked-on-you-no: 'You have the best older brother ever! Get him a pair of Holiday 4-Packs and enjoy some quality time with this great guy.'
+  uncle-couch: 'Get him a Holiday 4-Pack and get him off your couch!'
+  boss-no: 'No need to buy this person a gift. Take the money you would have spent and put it towards a Holiday 4-Pack of your own.'
+  boss-liked: 'Get him a Holiday 4-Pack. Can you say ''promotion''?'
+  boss-disliked: 'Get him a Holiday 4-Pack consisting of 4 weekday, day games and enjoy the extra time he is out of the office.'
+  father-in-law: 'Face it, you''ll never be good enough for his daughter. Your best chance of redeeming yourself would be to get him a Holiday 4-Pack.'
+  wife-fan: 'You have found yourself a true life partner. Get her a Holiday 4-Pack as a sign of your gratitude.'
+  wife-no-clothes: 'Good decision. You know your limitations. Get her a Holiday 4-Pack and spend your next few weekends watching college football instead of braving shopping malls only to get her a shirt she will return anyway.'
+  wife-knows-size: 'Oh boy, just get her the Holiday 4-Pack. Trust us, you''ll thank us later.'
+  wife-doesnt-know-size: 'Time to pull the plug on this little experiment and just get her a Holiday 4-Pack.'
+  girlfriend-fan: 'Nice, Bro! Get her a Holiday 4-Pack to make sure you don''t screw this up.'
+  girlfriend-not-yet: 'Dump her. But first give her a Holiday 4-Pack to soften the blow.'
+  mom-fan: 'Obviously you got your brains from your mother. Earn the title of "favorite child" by getting her a Holiday 4-Pack.'
+  likes-general: 'Well that was easy... Get her a Holiday 4-Pack. She can enjoy all of those things at Miller Park.'
+  likes-ornaments: 'Perfect! You get a free Bernie Brewer™ with every pair of Holiday 4-Packs you buy.'
+  mother-in-law-forget-what-she-wants: 'For just a minute, forget about what she wants... AH HA! Get her a gift you will not be ashamed to buy - like a Holiday 4-Pack.'
+  sister-older: 'The woman probably changed your diapers when you were a baby. You owe her BIG TIME. Get her a Holiday 4-Pack.'
+  sister-start-fresh: 'You know you can''t wait to see her face light up when she opens that Holiday 4-Pack. Just think of the memories you''ll make.'
+  cat-yes: 'You could get her a cat toy... Of course, then she will know that you think she is the crazy cat lady. A Holiday 4-Pack is safer.'
+  cat-no: 'Get her a Holiday 4-Pack. You can never go wrong with that.'
+ 
+comments:
+  fruit-cake: 'Have you ever actually tried fruitcake? Nobody likes that stuff.'
+  plaque: 'As if she doesn''t already have enough of those...'
+  sweater-for-dog: 'We both know how much you hate hand-knit sweaters. And lap dogs. And dogs in human clothes.'
+  poster: 'Do you really want to endure the strange looks you will get when you buy this?'
+  no-answer: 'You''d better keep thinking... She''s still mad at you for ruining Christmas last year.'
