@@ -142,13 +142,13 @@
   (response (name what-she-want) (answer no-answer))
 )
 =>
-(assert (question (name what-else-she-like) (answers fun-day-night-out quality-time delicious-food-drink collecting-ornaments) (type multi)))
+(assert (question (name what-else-she-like) (answers fun-day-night-out quality-time delicious-food-drink collecting-ornaments) (type single)))
 )
 
 (defrule ask-what-she-want
 (response (name why-buying-her-gift) (answer mother-in-law))
 =>
-(assert (question (name what-she-want) (answers fruit-cake plaque sweater-for-dog poster no-answer) (type multi)))
+(assert (question (name what-she-want) (answers fruit-cake plaque sweater-for-dog poster no-answer) (type single)))
 )
 
 (defrule ask-spoiled-as-a-child
