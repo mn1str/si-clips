@@ -27,7 +27,7 @@ questions:
   dads-handy:
     title: So dad is pretty handy huh?
     answers:
-      'yes': Yes
+      'yes': 'Yes'
       'no': No, he just thinks he is. In reality, he just ends up making things worse when he tries to fix them.
   uses-mug:
     title: And does he actually use this mug?
@@ -40,7 +40,7 @@ questions:
       'yes': Yes, that is exactly what happened.
       'no': No... he actually did start the house on fire.
   younger-or-older:
-    title: ''
+    title: Are they younger or older than you?
     answers:
       younger: Younger
       older: Older
@@ -63,13 +63,13 @@ questions:
   is-your-boss:
     title: Is this person your boss?
     answers:
-      'yes': Yes
-      'no': No
+      'yes': 'Yes'
+      'no': 'No'
   do-you-like-him:
     title: Do you like him?
     answers:
-      'yes': Yes
-      'no': No
+      'yes': 'Yes'
+      'no': 'No'
   why-buying-her-gift:
     title: Let's face it, you are in trouble. Why are you buying her a gift?
     answers:
@@ -82,13 +82,13 @@ questions:
   brewers-fan:
     title: Is she a Brewers fan?
     answers:
-      'yes': Yes
+      'yes': 'Yes'
       'no': Not yet
   considered-clothes:
     title: That's unfortunate, but she'll come around. Have you considered buying her clothes?
     answers:
-      'yes': Yes
-      'no': No
+      'yes': 'Yes'
+      'no': 'No'
   do-you-know-her-size:
     title: Really? You should know by now that no woman actually wants a man picking out her clothes. Do you even know her size?
     answers:
@@ -97,7 +97,7 @@ questions:
   mom-brewers-fan:
     title: Is she a Brewers fan?
     answers:
-      'yes': Yes
+      'yes': 'Yes'
       'no': She's not really in to sports.
   what-else-she-like:
     title: What else does she like?
@@ -113,6 +113,7 @@ questions:
       plaque: A 'Home is where the Heart is' Plaque
       sweater-for-dog: Hand-knit sweater for her lap dog
       poster: One of those creepy posters where the kids are dressed up like adults
+      no-answer: I don't know
   spoiled-as-a-child:
     title: Was she spoiled as a child?
     answers:
