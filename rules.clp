@@ -1,7 +1,6 @@
 (deftemplate question
 (slot name)
 (multislot answers)
-(slot type (allowed-values single multi))
 )
 
 (deftemplate response
@@ -17,45 +16,52 @@
 (slot name)
 )
 
+(defrule retract-last-question
+?i <- (question (name ?name))
+(response (name ?name))
+=>
+(retract ?i)
+)
+
 (defrule ask-gender
 =>
-(assert (question (name gender) (answers male female) (type single)))
+(assert (question (name gender) (answers male female)))
 )
 
 (defrule ask-male-relation
 (response (name gender) (answer male))
 =>
-(assert (question (name male-relation) (answers dad brother uncle co-worker father-in-law) (type single)))
+(assert (question (name male-relation) (answers dad brother uncle co-worker father-in-law)))
 )
 
 (defrule ask-last-gift
 (response (name male-relation) (answer dad))
 =>
-(assert (question (name last-gift) (answers tie tools mug grill) (type single)))
+(assert (question (name last-gift) (answers tie tools mug grill)))
 )
 
 (defrule ask-how-many-ties
 (response (name last-gift) (answer tie))
 =>
-(assert (question (name how-many-ties) (answers over-75 between-30-75) (type single)))
+(assert (question (name how-many-ties) (answers over-75 between-30-75)))
 )
 
 (defrule ask-dads-handy
 (response (name last-gift) (answer tools))
 =>
-(assert (question (name dads-handy) (answers yes no) (type single)))
+(assert (question (name dads-handy) (answers yes no)))
 )
 
 (defrule ask-uses-mug
 (response (name last-gift) (answer mug))
 =>
-(assert (question (name uses-mug) (answers yes no) (type single)))
+(assert (question (name uses-mug) (answers yes no)))
 )
 
 (defrule ask-grill-excited
 (response (name last-gift) (answer grill))
 =>
-(assert (question (name grill-excited) (answers yes no) (type single)))
+(assert (question (name grill-excited) (answers yes no)))
 )
 
 (defrule ask-younger-or-older
@@ -64,61 +70,61 @@
   (response (name why-buying-her-gift) (answer sister))
 )
 =>
-(assert (question (name younger-or-older) (answers younger older) (type single)))
+(assert (question (name younger-or-older) (answers younger older)))
 )
 
 (defrule ask-picked-on-him
 (response (name male-relation) (answer brother))
 (response (name younger-or-older) (answer younger))
 =>
-(assert (question (name picked-on-him) (answers yes no) (type single)))
+(assert (question (name picked-on-him) (answers yes no)))
 )
 
 (defrule ask-picked-on-you
 (response (name male-relation) (answer brother))
 (response (name younger-or-older) (answer older))
 =>
-(assert (question (name picked-on-you) (answers yes no) (type single)))
+(assert (question (name picked-on-you) (answers yes no)))
 )
 
 (defrule ask-last-time-saw-uncle
 (response (name male-relation) (answer uncle))
 =>
-(assert (question (name last-time-saw-uncle) (answers last-xmas couple-weeks last-week) (type single)))
+(assert (question (name last-time-saw-uncle) (answers last-xmas couple-weeks last-week)))
 )
 
 (defrule ask-is-your-boss
 (response (name gender) (answer male))
 (response (name male-relation) (answer co-worker))
 =>
-(assert (question (name is-your-boss) (answers yes no) (type single)))
+(assert (question (name is-your-boss) (answers yes no)))
 )
 
 (defrule ask-do-you-like-him
 (response (name male-relation) (answer co-worker))
 (response (name is-your-boss) (answer yes))
 =>
-(assert (question (name do-you-like-him) (answers yes no) (type single)))
+(assert (question (name do-you-like-him) (answers yes no)))
 )
 
 (defrule ask-why-buying-her-gift
 (response (name gender) (answer female))
 =>
-(assert (question (name why-buying-her-gift) (answers wife girlfriend mom mother-in-law sister co-worker) (type single)))
+(assert (question (name why-buying-her-gift) (answers wife girlfriend mom mother-in-law sister co-worker)))
 )
 
 (defrule ask-considered-clothes
 (response (name why-buying-her-gift) (answer wife))
 (response (name brewers-fan) (answer no))
 =>
-(assert (question (name considered-clothes) (answers yes no) (type single)))
+(assert (question (name considered-clothes) (answers yes no)))
 )
 
 (defrule ask-do-you-know-her-size
 (response (name why-buying-her-gift) (answer wife))
 (response (name considered-clothes) (answer yes))
 =>
-(assert (question (name do-you-know-her-size) (answers yes no) (type single)))
+(assert (question (name do-you-know-her-size) (answers yes no)))
 )
 
 (defrule ask-brewers-fan
@@ -127,55 +133,56 @@
   (response (name why-buying-her-gift) (answer girlfriend))
 )
 =>
-(assert (question (name brewers-fan) (answers yes no) (type single)))
+(assert (question (name brewers-fan) (answers yes no)))
 )
 
 (defrule ask-mom-brewers-fan
 (response (name why-buying-her-gift) (answer mom))
 =>
-(assert (question (name mom-brewers-fan) (answers yes no) (type single)))
+(assert (question (name mom-brewers-fan) (answers yes no)))
 )
 
 (defrule ask-what-else-she-like
 (or
   (response (name mom-brewers-fan) (answer no))
-  (response (name what-she-want) (answer no-answer))
+  (response (name what-she-want) (answer sweater-for-dog))
+  (response (name what-she-want) (answer poster))
 )
 =>
-(assert (question (name what-else-she-like) (answers fun-day-night-out quality-time delicious-food-drink collecting-ornaments) (type single)))
+(assert (question (name what-else-she-like) (answers fun-day-night-out quality-time delicious-food-drink collecting-ornaments)))
 )
 
 (defrule ask-what-she-want
 (response (name why-buying-her-gift) (answer mother-in-law))
 =>
-(assert (question (name what-she-want) (answers fruit-cake plaque sweater-for-dog poster no-answer) (type single)))
+(assert (question (name what-she-want) (answers fruit-cake plaque sweater-for-dog poster)))
 )
 
 (defrule ask-spoiled-as-a-child
 (response (name why-buying-her-gift) (answer sister))
 (response (name younger-or-older) (answer younger))
 =>
-(assert (question (name spoiled-as-a-child) (answers yes no) (type single)))
+(assert (question (name spoiled-as-a-child) (answers yes no)))
 )
 
 (defrule ask-still-dwelling
 (response (name why-buying-her-gift) (answer sister))
 (response (name spoiled-as-a-child) (answer yes))
 =>
-(assert (question (name still-dwelling) (answers start-fresh) (type single)))
+(assert (question (name still-dwelling) (answers start-fresh)))
 )
 
 (defrule ask-do-you-know-anything-coworker
 (response (name why-buying-her-gift) (answer co-worker))
 =>
-(assert (question (name do-you-know-anything) (answers yes no) (type single)))
+(assert (question (name do-you-know-anything) (answers yes no)))
 )
 
 (defrule ask-do-you-know-anything-sister
 (response (name why-buying-her-gift) (answer sister))
 (response (name spoiled-as-a-child) (answer no))
 =>
-(assert (question (name do-you-know-anything) (answers yes no) (type single)))
+(assert (question (name do-you-know-anything) (answers yes no)))
 )
 
 (defrule comment-fruit-cake
@@ -202,10 +209,13 @@
 (assert (comment (name poster)))
 )
 
-(defrule comment-no-answer
-(response (name what-she-want) (answer no-answer))
+(defrule comment-still-mad
+(or
+  (response (name what-she-want) (answer sweater-for-dog))
+  (response (name what-she-want) (answer poster))
+)
 =>
-(assert (comment (name no-answer)))
+(assert (comment (name still-mad)))
 )
 
 (defrule result-tie-over-75
@@ -376,8 +386,6 @@
 (or
   (response (name what-she-want) (answer fruit-cake))
   (response (name what-she-want) (answer plaque))
-  (response (name what-she-want) (answer sweater-for-dog))
-  (response (name what-she-want) (answer poster))
 )
 =>
 (assert (result (name mother-in-law-forget-what-she-wants)))

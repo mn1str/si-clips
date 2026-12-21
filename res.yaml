@@ -1,6 +1,6 @@
 questions:
   gender:
-    title: What is gender of the person receiving your gift?
+    title: What is the gender of the person receiving your gift?
     answers:
       male: Male
       female: Female
@@ -59,7 +59,7 @@ questions:
     answers:
       last-xmas: Last Christmas - He drank too much eggnog and passed out on the couch while watching basketball.
       couple-weeks: A couple weeks ago at Thanksgiving - He ate too much turkey and passed out on the couch while watching football.
-      last-week: Last week when he invited himself over than passed out on the couch while watching 'Scandal'
+      last-week: Last week when he invited himself over then passed out on the couch while watching 'Scandal'
   is-your-boss:
     title: Is this person your boss?
     answers:
@@ -110,10 +110,9 @@ questions:
     title: What does she really want for the holidays?
     answers:
       fruit-cake: Fruit cake
-      plaque: A 'Home is where the Heart is' Plaque
+      plaque: A 'Home is Where the Heart is' Plaque
       sweater-for-dog: Hand-knit sweater for her lap dog
       poster: One of those creepy posters where the kids are dressed up like adults
-      no-answer: I don't know
   spoiled-as-a-child:
     title: Was she spoiled as a child?
     answers:
@@ -140,7 +139,7 @@ results:
   picked-on-him-yes: 'Show him how much you''ve grown and make amends for your adolescent bullying by getting him a Holiday 4-Pack.'
   picked-on-him-no: 'You are the best older brother ever! You have probably already bought him multiple Holiday 4-Packs.'
   picked-on-you-yes: 'Here''s what you do: Get him a Holiday 4-Pack, then get yourself a 10-Pack and passive-aggressively demonstrate your newfound superiority.'
-  picked-on-you-no: 'You have the best older brother ever! Get him a pair of Holiday 4-Packs and enjoy some quality time with this great guy.'
+  picked-on-you-no: 'You have the best older brother ever! Get a pair of Holiday 4-Packs and enjoy some quality time with this great guy.'
   uncle-couch: 'Get him a Holiday 4-Pack and get him off your couch!'
   boss-no: 'No need to buy this person a gift. Take the money you would have spent and put it towards a Holiday 4-Pack of your own.'
   boss-liked: 'Get him a Holiday 4-Pack. Can you say ''promotion''?'
@@ -166,4 +165,12 @@ comments:
   plaque: 'As if she doesn''t already have enough of those...'
   sweater-for-dog: 'We both know how much you hate hand-knit sweaters. And lap dogs. And dogs in human clothes.'
   poster: 'Do you really want to endure the strange looks you will get when you buy this?'
-  no-answer: 'You''d better keep thinking... She''s still mad at you for ruining Christmas last year.'
+  still-mad: 'You''d better keep thinking... She''s still mad at you for ruining Christmas last year.'
+
+gui:
+  app-title: Gift Recommendation
+  question-progress: 'Question {number}'
+  results-heading: Your recommendation
+  select-answer-warning: Please select an answer.
+  continue-button: Continue
+  restart-button: Start over
