@@ -1,6 +1,9 @@
 # Gift Recommendation
 
-Install the dependencies and start the desktop app:
+**Requirements:**
+- Python 3.14
+
+**Installation and launch:**
 
 ```powershell
 python -m pip install -r requirements.txt
