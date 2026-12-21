@@ -18,6 +18,7 @@ def home():
     environment = clips.Environment()
     environment.load(os.path.join(FILE_DIR, "rules.clp"))
     environment.reset()
+    app.on_shutdown(environment.clear)
 
     dark = ui.dark_mode()
     dark.enable()
