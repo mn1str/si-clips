@@ -3,10 +3,23 @@
 **Requirements:**
 - Python 3.14
 
-**Installation and launch:**
+**Installation:**
+
+Install the Python dependencies:
 
 ```powershell
 python -m pip install -r requirements.txt
+```
+
+**Linux only:** Install the GTK backend for pywebview:
+
+```bash
+python -m pip install "pywebview[gtk]"
+```
+
+**Launch:**
+
+```bash
 python main.py
 ```
 
