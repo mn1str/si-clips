@@ -24,3 +24,9 @@ python main.py
 ```
 
 The app opens in a native desktop window.
+
+## Authors
+
+* Łukasz Puszkarski (nr albumu: 164093)
+
+* Miłosz Skrzypiec (nr albumu: 164028)
